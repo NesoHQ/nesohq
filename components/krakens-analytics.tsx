@@ -9,7 +9,7 @@ export function KrakensAnalytics() {
       strategy="afterInteractive"
       onLoad={() => {
         if (typeof window !== 'undefined' && (window as any).Krakens) {
-          (window as any).Krakens.init('hrd_2f181a4d20e8cfa185961c53d1f5fd6ad55b53ad5f21cf66ce3478ada571f0ae');
+          (window as any).Krakens.init('hrd_71ed6609c6b131e0603597472381a12095d53fd282fe6bbe963c7857a19304ff');
         }
       }}
     />
