@@ -14,6 +14,11 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
+
+
+ARG NEXT_PUBLIC_KRAKENS_ANALYTICS_KEY
+ENV NEXT_PUBLIC_KRAKENS_ANALYTICS_KEY=$NEXT_PUBLIC_KRAKENS_ANALYTICS_KEY
+
 RUN npm run build
 
 # Runner stage - minimal production image
